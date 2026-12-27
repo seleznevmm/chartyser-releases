@@ -1,1 +1,2 @@
-# My Project Name
+# JewelryWorks
+Jewelry workshop management desktop application
