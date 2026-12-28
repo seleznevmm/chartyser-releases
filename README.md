@@ -1,2 +1,3 @@
 # JewelryWorks
-Jewelry workshop management desktop application
+Jewelry workshop management application
+
